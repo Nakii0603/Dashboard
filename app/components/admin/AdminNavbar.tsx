@@ -5,22 +5,6 @@ import Link from "next/link";
 import { Logout, LogoutBtn } from "../global/LogoutBtn";
 
 export default function AdminSidebar() {
-  const [loading, setLoading] = useState<boolean>(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    const token = localStorage.getItem("token");
-    if (!token) {
-      setError("No token found. Please log in.");
-      setLoading(false);
-    } else {
-      setLoading(false);
-    }
-  }, []);
-
-  if (loading) return <div>Loading...</div>;
-  if (error) return <div>{error}</div>;
-
   return (
     <div className="flex h-screen rounded-[12px]">
       <div className="bg-white text-white w-[60px] flex flex-col items-center py-4">
