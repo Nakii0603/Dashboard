@@ -28,9 +28,9 @@ export default function AdminSidebar() {
             <img src="/icon/edit.png" alt="Survey" className="w-6 h-6" />
           </Link>
         </nav>
-        <div className="mt-auto mb-4">
+        {/* <div className="mt-auto mb-4">
           <Logout />
-        </div>
+        </div> */}
       </div>
     </div>
   );
@@ -83,9 +83,9 @@ function MenuBar() {
                 ))}
               </ul>
             </div>
-            <div className="mt-auto mb-4">
+            {/* <div className="mt-auto mb-4">
               <LogoutBtn />
-            </div>
+            </div> */}
           </div>
         </>
       )}
